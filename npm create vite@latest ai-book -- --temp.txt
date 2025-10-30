@@ -1,0 +1,5 @@
+npm create vite@latest ai-book -- --template react
+cd ai-book
+npm install axios jspdf docx file-saver
+npm install
+npm run dev
